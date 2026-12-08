@@ -17,18 +17,18 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/Trulioo/trulioo-ios.git", exact: "4.2.0-beta.0"),
+        .package(url: "https://github.com/Trulioo/trulioo-ios.git", exact: "4.2.0"),
     ],
     targets: [
         .binaryTarget(
             name: "TruliooKYCDocumentsCapture",
-            url: "https://github.com/Trulioo/kyc-documents-capture/releases/download/4.2.0-beta.0/TruliooKYCDocumentsCapture.xcframework.zip",
-            checksum: "8e473fceced9e704fe81c86833f7ffa10c0bc72d0af03cde496721eff90b28fe"
+            url: "https://github.com/Trulioo/kyc-documents-capture/releases/download/4.2.0/TruliooKYCDocumentsCapture.xcframework.zip",
+            checksum: "2379366dbee57cb64e6ab6c8e5aa62ffbc5e4bc6aec8088ef011285ddf2ceaea"
         ),
         .binaryTarget(
             name: "TruliooKYCDocumentsCaptureRuntime",
-            url: "https://github.com/Trulioo/kyc-documents-capture/releases/download/4.2.0-beta.0/TruliooKYCDocumentsCaptureRuntime.xcframework.zip",
-            checksum: "3a0650a763b5c7ec7c55f3aa3f1dbf5ccaaf55fdbc03d7be8af3944f6f08f2b8"
+            url: "https://github.com/Trulioo/kyc-documents-capture/releases/download/4.2.0/TruliooKYCDocumentsCaptureRuntime.xcframework.zip",
+            checksum: "07ee7f628de3b450fe7216916ebcfee18f44d00e33f0aadc5efd93075dc1882c"
         ),
         .target(
             name: "TruliooKYCDocumentsCaptureDependencies",
